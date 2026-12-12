@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://malakoot.info/sitemap.xml

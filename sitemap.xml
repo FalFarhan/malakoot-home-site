@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://malakoot.info/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/" />
+  </url>
+  <url>
+    <loc>https://malakoot.info/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/" />
+  </url>
+  <url>
+    <loc>https://malakoot.info/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/privacy/" />
+  </url>
+  <url>
+    <loc>https://malakoot.info/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/privacy/" />
+  </url>
+  <url>
+    <loc>https://malakoot.info/support/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/support/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/support/" />
+  </url>
+  <url>
+    <loc>https://malakoot.info/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/support/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/support/" />
+  </url>
+  <url>
+    <loc>https://malakoot.info/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/terms/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/terms/" />
+  </url>
+  <url>
+    <loc>https://malakoot.info/en/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://malakoot.info/terms/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://malakoot.info/en/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malakoot.info/terms/" />
+  </url>
+</urlset>
